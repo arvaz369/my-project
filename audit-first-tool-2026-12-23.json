@@ -1,0 +1,234 @@
+{
+  "results": [
+    {
+      "name": "initial disabled",
+      "ok": true
+    },
+    {
+      "name": "390 step1 empty",
+      "ok": true,
+      "details": {
+        "width": 390,
+        "scroll": 390,
+        "bad": []
+      }
+    },
+    {
+      "name": "url error",
+      "ok": true
+    },
+    {
+      "name": "audience business",
+      "ok": true,
+      "details": "Владелец малого бизнеса"
+    },
+    {
+      "name": "audience expert",
+      "ok": true,
+      "details": "Эксперт"
+    },
+    {
+      "name": "audience network",
+      "ok": true,
+      "details": "Сетевой предприниматель"
+    },
+    {
+      "name": "empty state",
+      "ok": true
+    },
+    {
+      "name": "390 step2 empty",
+      "ok": true,
+      "details": {
+        "width": 390,
+        "scroll": 390,
+        "bad": []
+      }
+    },
+    {
+      "name": "error state",
+      "ok": true
+    },
+    {
+      "name": "390 step2 error",
+      "ok": true,
+      "details": {
+        "width": 390,
+        "scroll": 390,
+        "bad": []
+      }
+    },
+    {
+      "name": "loading state",
+      "ok": true,
+      "details": [
+        {
+          "old": "error",
+          "current": "loading"
+        },
+        {
+          "old": "loading",
+          "current": "success"
+        }
+      ]
+    },
+    {
+      "name": "success state",
+      "ok": true
+    },
+    {
+      "name": "live price audit",
+      "ok": true,
+      "details": "Экспресс-аудит лендинга"
+    },
+    {
+      "name": "390 step2 audit",
+      "ok": true,
+      "details": {
+        "width": 390,
+        "scroll": 390,
+        "bad": []
+      }
+    },
+    {
+      "name": "result audit",
+      "ok": true,
+      "details": "Экспресс-аудит лендинга"
+    },
+    {
+      "name": "telegram audit",
+      "ok": true,
+      "details": "Здравствуйте. Хочу заказать: Экспресс-аудит лендинга. Стоимость: 3 900 ₽.\nТип клиента: Сетевой предприниматель.\nЛендинг: https://example.com/landing\nСкриншот формы: form.png. Прикреплю его к сообщению.\nОжидаю ваш PDF-отчёт"
+    },
+    {
+      "name": "390 step3 audit",
+      "ok": true,
+      "details": {
+        "width": 390,
+        "scroll": 390,
+        "bad": []
+      }
+    },
+    {
+      "name": "live price bot",
+      "ok": true,
+      "details": "Создание и подключение бота-квалификатора после аудита"
+    },
+    {
+      "name": "bot requires prior audit",
+      "ok": true
+    },
+    {
+      "name": "390 step2 bot",
+      "ok": true,
+      "details": {
+        "width": 390,
+        "scroll": 390,
+        "bad": []
+      }
+    },
+    {
+      "name": "result bot",
+      "ok": true,
+      "details": "Создание и подключение бота-квалификатора после аудита"
+    },
+    {
+      "name": "telegram bot",
+      "ok": true,
+      "details": "Здравствуйте. Хочу заказать: Создание и подключение бота-квалификатора после аудита. Стоимость: 6 000 ₽.\nТип клиента: Сетевой предприниматель.\nЛендинг: https://example.com/landing\nСкриншот формы: form.png. Прикреплю его к сообщению.\nЭкспресс-аудит уже выполнен.\nОжидаю создание и подключение бота-квалификатора."
+    },
+    {
+      "name": "390 step3 bot",
+      "ok": true,
+      "details": {
+        "width": 390,
+        "scroll": 390,
+        "bad": []
+      }
+    },
+    {
+      "name": "live price full",
+      "ok": true,
+      "details": "Система умного фильтра заявок под ключ"
+    },
+    {
+      "name": "390 step2 full",
+      "ok": true,
+      "details": {
+        "width": 390,
+        "scroll": 390,
+        "bad": []
+      }
+    },
+    {
+      "name": "result full",
+      "ok": true,
+      "details": "Система умного фильтра заявок под ключ"
+    },
+    {
+      "name": "telegram full",
+      "ok": true,
+      "details": "Здравствуйте. Хочу заказать: Система умного фильтра заявок под ключ. Стоимость: 9 900 ₽.\nТип клиента: Сетевой предприниматель.\nЛендинг: https://example.com/landing\nСкриншот формы: form.png. Прикреплю его к сообщению.\nОжидаю PDF-отчёт и внедрение бота-квалификатора."
+    },
+    {
+      "name": "390 step3 full",
+      "ok": true,
+      "details": {
+        "width": 390,
+        "scroll": 390,
+        "bad": []
+      }
+    },
+    {
+      "name": "390 long filename",
+      "ok": true,
+      "details": {
+        "width": 390,
+        "scroll": 390,
+        "bad": []
+      }
+    },
+    {
+      "name": "390 result long filename",
+      "ok": true,
+      "details": {
+        "width": 390,
+        "scroll": 390,
+        "bad": []
+      }
+    },
+    {
+      "name": "1280 result",
+      "ok": true,
+      "details": {
+        "width": 1280,
+        "scroll": 1280,
+        "bad": []
+      }
+    },
+    {
+      "name": "first audience click after invalid URL",
+      "ok": false,
+      "details": [
+        {
+          "selected": false,
+          "errorVisible": true
+        },
+        {
+          "selected": false,
+          "errorVisible": true
+        },
+        {
+          "selected": false,
+          "errorVisible": true
+        }
+      ]
+    },
+    {
+      "name": "console clean",
+      "ok": true,
+      "details": []
+    }
+  ],
+  "errors": []
+}

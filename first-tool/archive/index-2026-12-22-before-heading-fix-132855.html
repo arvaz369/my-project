@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Пришлите ссылку на лендинг и скриншот формы заявки. После экспресс-аудита вы получите PDF-отчёт на 1-2 страницы и предложение по внедрению бота-квалификатора.">
+  <title>Экспресс-аудит вашего лендинга</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --page: #f4f6f3;
+      --surface: #ffffff;
+      --ink: #25352e;
+      --muted: #59665f;
+      --line: #d7dfd8;
+      --accent: #286347;
+      --tint: #eaf1eb;
+      --radius: 12px;
+      font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+      font-size: 18px;
+      line-height: 1.55;
+      font-synthesis: none;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--page); color: var(--ink); }
+    ::selection { background: #d2e6d7; color: var(--ink); }
+    button, input { font: inherit; }
+    button { touch-action: manipulation; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
+
+    .page {
+      width: min(100% - 64px, 840px);
+      margin-inline: auto;
+      padding-block: 36px 48px;
+    }
+    .brand {
+      margin: 0 0 44px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    h1, h2, p { margin: 0; }
+    h1 {
+      max-width: 17ch;
+      font-size: clamp(2rem, 4.5vw, 3.2rem);
+      line-height: 1.12;
+      letter-spacing: -0.035em;
+      font-weight: 650;
+      text-wrap: balance;
+    }
+    .intro {
+      max-width: 59ch;
+      margin-top: 22px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .audience { max-width: 64ch; margin-top: 16px; color: var(--muted); font-size: 0.9rem; }
+    .progress {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin: 30px 0 24px;
+      padding: 0;
+      list-style: none;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .progress li { display: flex; align-items: center; gap: 18px; }
+    .progress li + li::before { content: "·"; color: var(--muted); }
+    .progress [aria-current="step"] { color: var(--accent); font-weight: 650; }
+    .sheet {
+      padding: 38px 44px 32px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+    }
+    .preview-note {
+      margin-bottom: 30px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    .step + .step {
+      margin-top: 36px;
+      padding-top: 32px;
+      border-top: 1px solid var(--line);
+    }
+    .step-number {
+      margin-bottom: 10px;
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 650;
+    }
+    h2 {
+      font-size: clamp(1.3rem, 3vw, 1.65rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      font-weight: 650;
+      text-wrap: balance;
+    }
+    .step-help { margin-top: 10px; color: var(--muted); font-size: 0.94rem; }
+    .field-label { display: block; margin-top: 22px; margin-bottom: 8px; font-size: 0.9rem; font-weight: 600; }
+    .url-input {
+      display: block;
+      width: 100%;
+      min-width: 0;
+      min-height: 58px;
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      color: var(--ink);
+      opacity: 1;
+    }
+    .url-input::placeholder { color: var(--muted); opacity: 1; }
+    .field-help { margin-top: 10px; color: var(--muted); font-size: 0.85rem; }
+    .upload {
+      margin-top: 22px;
+      padding: 24px;
+      border: 1px dashed #8a9b90;
+      border-radius: var(--radius);
+      text-align: center;
+    }
+    .upload p { margin-top: 12px; color: var(--muted); font-size: 0.85rem; }
+    .deliverables { margin: 22px 0 0; padding: 0; list-style: none; }
+    .deliverables li + li { margin-top: 20px; }
+    .deliverables h3 { margin: 0; font-size: 1rem; line-height: 1.4; font-weight: 650; }
+    .deliverables p { margin-top: 6px; color: var(--muted); font-size: 0.94rem; }
+    .navigation {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 54px;
+      padding: 12px 28px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      color: var(--ink);
+      font-weight: 600;
+      font-size: 0.94rem;
+      line-height: 1.4;
+      text-align: center;
+    }
+    .button:disabled { opacity: 1; cursor: not-allowed; }
+    .button-primary { border-color: var(--accent); background: var(--accent); color: #fff; }
+    .finish {
+      margin-top: 26px;
+      padding: 30px 34px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: var(--tint);
+    }
+    .finish h2 { max-width: 25ch; }
+    .finish p { max-width: 60ch; margin-top: 14px; color: var(--muted); }
+    .finish .button { margin-top: 24px; background: transparent; border-color: #9baa9d; }
+    .finish .button-primary { background: var(--accent); border-color: var(--accent); }
+    .finish .link-note { margin-top: 10px; font-size: 0.8rem; }
+    .footer { margin-top: 24px; color: var(--muted); font-size: 0.78rem; }
+
+    @media (max-width: 600px) {
+      .page { width: calc(100% - 32px); padding-block: 24px 32px; }
+      .brand { margin-bottom: 30px; font-size: 0.78rem; }
+      h1 { font-size: 2rem; }
+      .intro { margin-top: 18px; font-size: 1rem; }
+      .progress { gap: 12px; margin-block: 26px 20px; font-size: 0.85rem; }
+      .progress li { gap: 12px; }
+      .sheet { padding: 24px 20px; border-radius: 16px; }
+      .preview-note { margin-bottom: 24px; padding-bottom: 20px; }
+      .step + .step { margin-top: 28px; padding-top: 26px; }
+      .url-input { padding-inline: 12px; font-size: 0.94rem; }
+      .upload { padding: 22px 14px; }
+      .upload .button { width: 100%; padding-inline: 10px; }
+      .navigation { gap: 12px; }
+      .navigation .button { flex: 1; min-width: 0; padding-inline: 16px; }
+      .finish { padding: 26px 22px; border-radius: 16px; }
+      .finish .button { width: 100%; padding-inline: 12px; }
+    }
+    @media (forced-colors: active) {
+      .url-input, .upload { border-color: GrayText; }
+      .button:disabled { border-color: GrayText; color: GrayText; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <p class="brand">Система умного фильтра заявок</p>
+      <h1>Экспресс-аудит вашего лендинга</h1>
+      <p class="intro">Пришлите ссылку на страницу и скриншот формы заявки. Я проверю сбор данных и базовую техническую работу лендинга.</p>
+      <p class="audience">Для владельцев малого бизнеса, экспертов и сетевых предпринимателей, которые теряют время на «туристов» и беспокоятся о штрафах за некорректный сбор данных.</p>
+    </header>
+
+    <ol class="progress" aria-label="Шаги экспресс-аудита">
+      <li><span aria-current="step">Шаг 1</span></li>
+      <li><span>Шаг 2</span></li>
+      <li><span>Шаг 3</span></li>
+    </ol>
+
+    <div class="sheet" aria-describedby="preview-note">
+      <p id="preview-note" class="preview-note">Предварительный макет. Все три шага показаны сразу. Ввод ссылки, загрузка скриншота и отправка пока недоступны.</p>
+
+      <section class="step" aria-labelledby="task-heading">
+        <p class="step-number">Шаг 1</p>
+        <h2 id="task-heading">Пришлите ссылку на лендинг</h2>
+        <p class="step-help">На страницу, где вы предлагаете продукт или услугу и собираете заявки.</p>
+        <label class="field-label" for="landing-url">Ссылка на лендинг</label>
+        <input class="url-input" id="landing-url" name="landing-url" type="url" placeholder="Вставьте ссылку на страницу" disabled aria-describedby="landing-help preview-note">
+        <p id="landing-help" class="field-help">Нужна только публичная ссылка. Доступы к админке и хостингу не требуются.</p>
+      </section>
+
+      <section class="step" aria-labelledby="source-heading">
+        <p class="step-number">Шаг 2</p>
+        <h2 id="source-heading">Добавьте скриншот формы заявки</h2>
+        <p class="step-help">Покажите форму целиком: поля, кнопку отправки, галочки согласия и тексты со ссылками рядом с ними.</p>
+        <div class="upload" role="group" aria-label="Скриншот формы заявки">
+          <button class="button" type="button" disabled aria-describedby="screenshot-help preview-note">Выбрать скриншот</button>
+          <p>Файл не выбран</p>
+        </div>
+        <p id="screenshot-help" class="field-help">Сделайте снимок пустой формы, чтобы на нём не было данных ваших клиентов.</p>
+      </section>
+
+      <section class="step" aria-labelledby="destination-heading">
+        <p class="step-number">Шаг 3</p>
+        <h2 id="destination-heading">Получите отчёт и предложение</h2>
+        <p class="step-help">Я проверю лендинг и форму заявки. После проверки пришлю:</p>
+        <ul class="deliverables">
+          <li>
+            <h3>PDF-отчёт на 1-2 страницы</h3>
+            <p>Какие риски есть при сборе данных, где могут теряться заявки и что исправить в первую очередь. Только найденные проблемы и конкретные рекомендации.</p>
+          </li>
+          <li>
+            <h3>Предложение по боту-квалификатору</h3>
+            <p>Как настроить первые вопросы клиенту и отбор по бюджету и намерению купить, чтобы передавать вам готовые к разговору контакты.</p>
+          </li>
+        </ul>
+      </section>
+
+      <div class="navigation" aria-label="Переход между шагами">
+        <button class="button" type="button" disabled aria-describedby="preview-note">Назад</button>
+        <button class="button" type="button" disabled aria-describedby="preview-note">Дальше</button>
+      </div>
+    </div>
+
+    <section class="finish" aria-labelledby="finish-heading">
+      <h2 id="finish-heading">Начнём с проверки вашего лендинга</h2>
+      <p>Пришлите мне в Telegram ссылку и скриншот формы. По отчёту вы сможете исправить ошибки самостоятельно или обсудить со мной внедрение бота-квалификатора.</p>
+      <!-- Заглушка согласована. Когда появится адрес, заменить кнопку ссылкой на Telegram. -->
+      <button class="button button-primary" type="button" disabled aria-describedby="telegram-note">Написать в Telegram</button>
+      <p id="telegram-note" class="link-note">Ссылка скоро появится.</p>
+    </section>
+
+    <footer class="footer">В этом макете данные никуда не отправляются.</footer>
+  </main>
+  <script>
+    // Статичный скелет экспресс-аудита. Ввод, загрузка и отправка не подключены.
+  </script>
+</body>
+</html>

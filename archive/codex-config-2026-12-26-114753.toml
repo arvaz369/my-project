@@ -1,0 +1,125 @@
+model_context_window = 1000000
+model_auto_compact_token_limit = 900000
+model = "gpt-6-astra"
+model_reasoning_effort = "medium"
+notify = [ "C:\\Users\\Пользователь\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\b474a88d5d105afa\\bin\\node_modules\\@oai\\sky\\bin\\windows\\codex-computer-use.exe", "turn-ended" ]
+service_tier = "priority"
+[windows]
+sandbox = "elevated"
+
+[marketplaces.openai-bundled]
+source_type = "local"
+source = '\\?\C:\Users\Пользователь\.codex\.tmp\bundled-marketplaces\openai-bundled'
+
+[marketplaces.openai-primary-runtime]
+source_type = "local"
+source = '\\?\C:\Users\Пользователь\.cache\codex-runtimes\codex-primary-runtime\plugins\openai-primary-runtime'
+
+[plugins."browser@openai-bundled"]
+enabled = true
+
+[plugins."visualize@openai-bundled"]
+enabled = true
+
+[plugins."documents@openai-primary-runtime"]
+enabled = true
+
+[plugins."pdf@openai-primary-runtime"]
+enabled = true
+
+[plugins."spreadsheets@openai-primary-runtime"]
+enabled = true
+
+[plugins."presentations@openai-primary-runtime"]
+enabled = true
+
+[plugins."template-creator@openai-primary-runtime"]
+enabled = true
+
+[plugins."computer-use@openai-bundled"]
+enabled = true
+
+[plugins."codex-app-tools@openai-bundled"]
+enabled = true
+
+[plugins."unified-computer-use@openai-bundled"]
+enabled = true
+
+[features]
+js_repl = false
+
+[shell_environment_policy.set]
+NODE_REPL_TRUSTED_BROWSER_CLIENT_SHA256S = "e7f98a8ce324234ed7f3be8fa39ba54b26e2e8fc79feed2470dcd0871af4a5b3"
+
+[projects.'c:\users\Пользователь\documents\codex\2026-07-24\use-the-available-slack-integration-to']
+trust_level = "trusted"
+
+[projects.'c:\users\Пользователь\documents\codex\2026-07-24\use-the-available-google-calendar-integration']
+trust_level = "trusted"
+
+[projects.'c:\users\Пользователь\documents\codex\2026-07-24\new-chat']
+trust_level = "trusted"
+
+[projects.'c:\users\Пользователь\documents\codex\2026-07-25\html-cta-3-cta-inline-css']
+trust_level = "trusted"
+
+[projects.'d:\!system\documents\demo msb']
+trust_level = "trusted"
+
+[projects.'d:\Ревизия_ноутбука']
+trust_level = "trusted"
+
+[projects.'d:\!system\documents\projects\jarvis']
+trust_level = "trusted"
+
+[projects.'c:\users\Пользователь\documents\projects\jarik']
+trust_level = "trusted"
+
+[projects.'d:\projects\my-project']
+trust_level = "trusted"
+
+[projects.'c:\users\Пользователь\documents\codex\2026-12-23\x20']
+trust_level = "trusted"
+
+[projects.'c:\users\Пользователь\documents\codex\2026-12-23\feedback-x20']
+trust_level = "trusted"
+
+[projects.'c:\users\Пользователь\documents\codex\2026-12-23\feedback-x20-2']
+trust_level = "trusted"
+
+[projects.'c:\users\Пользователь\documents\codex\2026-12-23\new-chat']
+trust_level = "trusted"
+
+[desktop]
+conversationDetailMode = "STEPS_COMMANDS"
+ambient-suggestions-enabled = true
+followUpQueueMode = "queue"
+browser-download-prompt-enabled = true
+
+[mcp_servers.node_repl]
+args = []
+command = 'C:\Users\Пользователь\AppData\Local\OpenAI\Codex\runtimes\cua_node\b474a88d5d105afa\bin\node_repl.exe'
+startup_timeout_sec = 120
+
+[mcp_servers.node_repl.env]
+NODE_REPL_NATIVE_PIPE_CONNECT_TIMEOUT_MS = "1000"
+NODE_REPL_NODE_MODULE_DIRS = 'C:\Users\Пользователь\AppData\Local\OpenAI\Codex\runtimes\cua_node\b474a88d5d105afa\bin\node_modules'
+NODE_REPL_NODE_PATH = 'C:\Users\Пользователь\AppData\Local\OpenAI\Codex\runtimes\cua_node\b474a88d5d105afa\bin\node.exe'
+NODE_REPL_TRUSTED_CODE_PATHS = 'C:\Users\Пользователь\.codex;C:\Users\Пользователь\AppData\Local\OpenAI\Codex\runtimes\cua_node\b474a88d5d105afa\bin\node_modules'
+CODEX_HOME = 'C:\Users\Пользователь\.codex'
+BROWSER_USE_AVAILABLE_BACKENDS = "chrome,iab"
+BROWSER_USE_TINYSKY_ENABLED = "1"
+NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER = ""
+NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME = ""
+BROWSER_USE_CODEX_APP_BUILD_FLAVOR = "prod"
+BROWSER_USE_CODEX_APP_VERSION = "26.901.51231"
+NODE_REPL_TRUSTED_SERVICES = '{"browser":"C:/Users/Пользователь/.codex/plugins/cache/openai-bundled/browser/26.901.51231/scripts/browser-service.mjs","sky":"@oai/sky/service"}'
+SKY_CUA_NATIVE_PIPE = "1"
+SKY_CUA_NATIVE_PIPE_DIRECTORY = '\\.\pipe\codex-computer-use-3c7ce3ef-f5e8-4fbd-af22-fd1333bfabcd'
+CODEX_CLI_PATH = 'C:\Users\Пользователь\AppData\Local\OpenAI\Codex\bin\8e5b6932251c2c1c\codex.exe'
+
+[browser_use]
+allow_history_access = false
+
+[features.context_management]
+experimental_mode = true
